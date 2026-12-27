@@ -326,7 +326,7 @@ function prepare(i){
 const stops=chapters.map(()=>{
  const el=document.createElement('div');E.runway.append(el);return el
 });
-const nextLabel=['Scroll to enter','The invitation','The line-up',...W.events.slice(1).map(e=>e.tab),'Photo booth','Save us a dance?','Back to the top'];
+const nextLabel=['Scroll to enter','The invitation','The line-up',...W.events.slice(1).map(e=>e.tab),'Photo booth','See you there?','Back to the top'];
 const ctx=E.confetti.getContext('2d');
 // In the two floral scenes the near petals drift past the lens faster than the fabric.
 const petals=[];
