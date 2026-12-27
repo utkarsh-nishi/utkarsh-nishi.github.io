@@ -32,7 +32,7 @@ window.wedding={
    tip:'Pick one shade or mix all three. Light cottons and flowing fabrics work well for the afternoon.'},
   {name:'Sangeet & Cocktail',tab:'Sangeet',photo:'sangeet',start:'20270305T200000',
    line:'Bring your best boliyan. Both families take the floor tonight.',
-   theme:'Jewel tones & bling',colours:[['Emerald','#077055'],['Sapphire','#253ca5'],['Ruby','#a51045']],
+   theme:'Jewel tones, black & bling',colours:[['Emerald','#077055'],['Sapphire','#253ca5'],['Ruby','#a51045'],['Black','#000000']],
    tip:'Think rich silks, mirror work or a little sparkle. Wear shoes you can dance in.'},
   {name:'Pheras',tab:'Pheras',photo:'pheras',start:'20270306T140000',baraat:'20270306T110000',
    theme:'Pastels',colours:[['Blush','#ffced9'],['Pistachio','#cde6c0'],['Powder blue','#c7e3ff'],['Lilac','#decbf4']],
